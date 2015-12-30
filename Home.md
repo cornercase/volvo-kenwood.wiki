@@ -6,7 +6,7 @@ Temporary links
 Purchased integration systems - http://forums.swedespeed.com/showthread.php?55892
 CanBus Extender - http://www.vivaperformance.com/canbus-function-extender-kit-cfe/
 Canbus hacking - http://hackingvolvo.blogspot.com/2012/11/our-mysterious-friend-can-bus.html
-
+Another CANBUS thing - http://www.ampire.de/Multimedia-Solutions/CAS-SHOP/CX-Series/CAN-bus-interface-box-for-numerious-functions.htm?shop=ampire_en&SessionId=&a=article&ProdNr=CX-401&t=2897&c=4091&p=4091
 
 
 

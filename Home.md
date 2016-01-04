@@ -20,7 +20,7 @@ Connected the oscilloscope...
 
 and success! 29bit communication @ 125kbit/second. Remind you, this is the low-speed network, but for now, I don't need to access the high-speed can bus connected to engine room modules. Hooked up ELM again to laptop and voila! CAN bus interface is open and messages are firing away at 200-300/sec. 
 
-Kenwood codes:
+Kenwood codes from http://custombaggerforum.com/forum/showthread.php?551-Road-Glide-Hacks&p=7085&viewfull=1#post7085
 `
 > //////////////////////////////////////////////////////////////////////////////
 > //
